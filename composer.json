@@ -1,0 +1,24 @@
+{
+    "name": "hryvinskyi/magento2-delivery-services-api",
+    "description": "Published contracts of the delivery-services carrier: the catalogue of delivery services, rules, zones and calendars as REST data types, the service contracts that read and write it, the offer engine port, and the condition and action extension points.",
+    "type": "magento2-module",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0||~8.4.0||~8.5.0",
+        "magento/framework": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Hryvinskyi\\DeliveryServicesApi\\": ""
+        }
+    }
+}
